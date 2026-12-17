@@ -4,6 +4,14 @@ Materia: Lenguajes de Programación | Periodo: 2026-2 | Estado: Completado
 
 ## Capturas / Demo
 
+Las dos capturas del emulador corresponden a pruebas de registro y consulta. La interfaz de esas pruebas tiene etiquetas distintas de la versión del repositorio. El fragmento de código muestra el método `Guardar` de [MainActivity.java](app/src/main/java/com/example/conexionbd/MainActivity.java#L65-L83).
+
+<img src="docs/screenshots/main.png" alt="Formulario de registro" width="255">
+
+<img src="docs/screenshots/listado.png" alt="Listado de personas" width="255">
+
+![Código de guardado en SQLite](docs/screenshots/codigo.png)
+
 Guarda un nombre y un apellido de prueba. Anota el ID que aparece, cierra la aplicación y vuelve a consultar ese ID. El registro debe conservarse en SQLite. Abre Listado para comprobar el orden por apellido.
 
 - Escribe Nombre y Apellido y pulsa Guardar. El ID se genera automáticamente; Guardar siempre crea una persona nueva.
@@ -36,8 +44,8 @@ Para compilar desde la terminal usa `./gradlew assembleDebug` en macOS o Linux y
 
 | Indicador | Valor |
 |---|---:|
-| [Commits totales](https://github.com/brichang625/Android-Studio-phone/commits/main/) | 2 |
-| [Issues](https://github.com/brichang625/Android-Studio-phone/issues?q=is%3Aissue) / [PRs fusionados](https://github.com/brichang625/Android-Studio-phone/pulls?q=is%3Apr+is%3Amerged) | 0 / 1 |
+| [Commits totales](https://github.com/brichang625/Android-Studio-phone/commits/main/) | 3 |
+| [Issues](https://github.com/brichang625/Android-Studio-phone/issues?q=is%3Aissue) / [PRs fusionados](https://github.com/brichang625/Android-Studio-phone/pulls?q=is%3Apr+is%3Amerged) | 0 / 2 |
 | Cobertura de pruebas | Sin medir |
 | Última actualización | 2026-12-17 |
 
