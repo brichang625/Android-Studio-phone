@@ -1,8 +1,10 @@
 # ConexionBD
 
-Proyecto Java con vistas XML y SQLite. Abre esta carpeta desde Android Studio con **Open**.
+Materia: Lenguajes de Programación | Periodo: 2026-2 | Estado: Completado
 
-## Uso
+## Capturas / Demo
+
+Guarda un nombre y un apellido de prueba. Anota el ID que aparece, cierra la aplicación y vuelve a consultar ese ID. El registro debe conservarse en SQLite. Abre Listado para comprobar el orden por apellido.
 
 - Escribe Nombre y Apellido y pulsa Guardar. El ID se genera automáticamente; Guardar siempre crea una persona nueva.
 - Escribe un ID y pulsa Consultar para recuperar una persona.
@@ -11,6 +13,15 @@ Proyecto Java con vistas XML y SQLite. Abre esta carpeta desde Android Studio co
 - Listado muestra todas las personas. Regresar vuelve al formulario.
 - Limpiar vacía el formulario sin borrar registros.
 
+## Funcionalidad
+
+- [x] Guardar y consultar una persona por ID. [Commit](https://github.com/brichang625/Android-Studio-phone/commit/7b21329c8bdbe1c12e80617f4227573e83c8cadc)
+- [x] Modificar o eliminar el registro seleccionado. [Commit](https://github.com/brichang625/Android-Studio-phone/commit/7b21329c8bdbe1c12e80617f4227573e83c8cadc)
+- [x] Listar las personas por apellido. [Commit](https://github.com/brichang625/Android-Studio-phone/commit/7b21329c8bdbe1c12e80617f4227573e83c8cadc)
+
+## Tecnologías
+
+`Java 17` | `Android SDK 36` | `XML` | `SQLite` | `Gradle`
 
 ## Ejecución
 
@@ -21,6 +32,23 @@ Proyecto Java con vistas XML y SQLite. Abre esta carpeta desde Android Studio co
 
 Para compilar desde la terminal usa `./gradlew assembleDebug` en macOS o Linux y `gradlew.bat assembleDebug` en Windows.
 
-## Prueba rápida
+## Métricas de Progreso
 
-Guarda un nombre y un apellido de prueba. Anota el ID que aparece, cierra la aplicación y vuelve a consultar ese ID. El registro debe conservarse en SQLite. Abre Listado para comprobar el orden por apellido.
+| Indicador | Valor |
+|---|---:|
+| [Commits totales](https://github.com/brichang625/Android-Studio-phone/commits/main/) | 2 |
+| [Issues](https://github.com/brichang625/Android-Studio-phone/issues?q=is%3Aissue) / [PRs fusionados](https://github.com/brichang625/Android-Studio-phone/pulls?q=is%3Apr+is%3Amerged) | 0 / 1 |
+| Cobertura de pruebas | Sin medir |
+| Última actualización | 2026-12-17 |
+
+Rama `main`. Incluye la integración de esta documentación.
+
+## Reflexión y Aprendizajes
+
+- **Habilidades desarrolladas.** Aprendí a mantener los datos fuera de la pantalla para recuperarlos incluso después de cerrar la aplicación.
+
+- **Qué funcionó bien.** Usar el ID como referencia distingue a personas con el mismo nombre. El listado por apellido facilita comprobar las modificaciones.
+
+- **Qué se podría mejorar.** Añadiría una confirmación antes de eliminar y validaría las entradas vacías y los identificadores inexistentes en todas las operaciones.
+
+- **Conceptos clave aplicados.** Persistencia local, claves primarias, ciclo de vida de actividades, eventos y operaciones CRUD.
